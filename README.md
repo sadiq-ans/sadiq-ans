@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Sadiq
+# Hi, I'm Sadiq
 
 ### Full Stack Developer | Building scalable, modern & user-focused web applications
 
@@ -8,9 +8,9 @@ I focus on writing clean, maintainable code, learning new technologies, and buil
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
-### 🎨 Frontend
+### Frontend
 
 * HTML5
 * CSS3
@@ -18,18 +18,18 @@ I focus on writing clean, maintainable code, learning new technologies, and buil
 * React
 * Bootstrap
 
-### ⚙️ Backend
+### Backend
 
 * Node.js
 * Express.js
 * REST APIs
 * Authentication & Authorization
 
-### 🗄️ Database
+### Database
 
 * MongoDB
 
-### 🔧 Tools & Platforms
+### Tools & Platforms
 
 * Git & GitHub
 * Postman
@@ -39,9 +39,9 @@ I focus on writing clean, maintainable code, learning new technologies, and buil
 
 ---
 
----
+Projects:
 
-1.  Digital Marketing Agency
+Digital Marketing Agency
 
 A full-stack application designed to solve a real-world problem with a modern and scalable architecture.
 
@@ -54,25 +54,21 @@ conversion-focused call-to-action sections.
 - Optimized the website for cross-device compatibility, performance, and SEO-friendly structure.
 Deployed the production website using GitHub Pages.
 
-* 
-
-🔗 View Project
-
 ---
 
-## ❤️ Support My Work
+## Support My Work
 
 If you find my projects useful or interesting:
 
-⭐ **Star my repositories**
-🍴 **Fork and experiment with my projects**
-🐛 **Report issues or suggest improvements**
-🤝 **Contribute and collaborate**
+**Star my repositories**
+**Fork and experiment with my projects**
+**Report issues or suggest improvements**
+**Contribute and collaborate**
 
 Every star, contribution, and piece of feedback is appreciated!
 
 ---
 
-### 💬 Let's Build Something Great Together
+### Let's Build Something Great Together
 
 Thanks for visiting my profile! 🚀
