@@ -1,69 +1,78 @@
-# Hi there, I'm Sadiq! 👋
+# 👋 Hi, I'm Sadiq
 
-Welcome to my GitHub profile. I'm passionate about building innovative solutions and contributing to open-source projects.
+### Full Stack Developer | Building scalable, modern & user-focused web applications
 
----
+I’m currently pursuing Full Stack Developer training, with a passion for turning ideas into reliable, high-quality digital products. I enjoy working across the entire development stack — from designing responsive interfaces to building robust APIs, databases, and backend systems.
 
-## 🚀 About Me
-
-I'm a developer dedicated to creating impactful software and collaborating with the global tech community. Here you'll find my projects, contributions, and the work I'm most excited about.
-
----
-
-## 💼 What I Do
-
-- **Build & Ship**: Creating applications that solve real-world problems
-- **Collaborate**: Contributing to open-source and team projects
-- **Learn & Grow**: Continuously exploring new technologies and best practices
-- **Share Knowledge**: Writing clean, maintainable code and documenting my work
+I focus on writing clean, maintainable code, learning new technologies, and building projects that solve real-world problems.
 
 ---
 
 ## 🛠️ Tech Stack
 
-*(To be personalized based on your skills)*
+### 🎨 Frontend
 
-- Languages & Frameworks
-- Tools & Platforms
-- Databases & Infrastructure
+* HTML5
+* CSS3
+* JavaScript
+* React
+* Bootstrap
 
----
+### ⚙️ Backend
 
-## 📂 Featured Projects
+* Node.js
+* Express.js
+* REST APIs
+* Authentication & Authorization
 
-Check out my repositories below to see what I've been working on:
+### 🗄️ Database
 
-- 🔗 *Your projects will appear here*
+* MongoDB
 
----
+### 🔧 Tools & Platforms
 
-## 📊 GitHub Stats
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=sadiq-ans&show_icons=true&theme=radical)
-
----
-
-## 🤝 Let's Connect
-
-I'm always interested in collaborating on exciting projects and connecting with fellow developers.
-
-- 🔗 *LinkedIn: [Your LinkedIn URL]*
-- 🐦 *Twitter: [@YourHandle]*
-- 💼 *Portfolio: [Your Website]*
-- 📧 *Email: [Your Email]*
+* Git & GitHub
+* Postman
+* VS Code
+* Vercel
+* AI Tools (ChatGPT, Claude)
 
 ---
 
-## 📝 Latest Blog Posts
+---
 
-*Coming soon...*
+1.  Digital Marketing Agency
+
+A full-stack application designed to solve a real-world problem with a modern and scalable architecture.
+
+Tech: HTML · CSS · JavaScript · Responsive Layout
+
+- Developed a responsive SEO & Digital Marketing Agency website with modern UI/UX and structured
+service, portfolio, blog, and contact sections.
+- Implemented responsive layouts, interactive navigation, reusable frontend components, and
+conversion-focused call-to-action sections.
+- Optimized the website for cross-device compatibility, performance, and SEO-friendly structure.
+Deployed the production website using GitHub Pages.
+
+* 
+
+🔗 View Project
 
 ---
 
-## ⭐ Support My Work
+## ❤️ Support My Work
 
-If you find my projects helpful, consider giving them a star ⭐ and feel free to fork, contribute, or reach out!
+If you find my projects useful or interesting:
+
+⭐ **Star my repositories**
+🍴 **Fork and experiment with my projects**
+🐛 **Report issues or suggest improvements**
+🤝 **Contribute and collaborate**
+
+Every star, contribution, and piece of feedback is appreciated!
 
 ---
 
-*Last updated: August 24, 2026*
+### 💬 Let's Build Something Great Together
+
+Thanks for visiting my profile! 🚀
