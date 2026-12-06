@@ -6,6 +6,8 @@ Enthusiastic and detail-oriented junior tech professional with a passion for tur
 
 I focus on writing clean, maintainable code, learning new technologies, and building projects that solve real-world problems.
 
+Portfolio: https://sadiq-ans.github.io/portfolio2026/
+
 ---
 
 ## Tech Stack
